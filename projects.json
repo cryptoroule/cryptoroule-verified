@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "CR-2026-0001",
+    "name": "ROULE Token",
+    "symbol": "ROUL",
+    "chain": "BNB Chain",
+    "contract": "0x0a5bDC25afFB394F63ED8eB488E79a9129D10927",
+    "status": "Pending",
+    "website": "https://www.cryptoroule.com/",
+    "audit": null,
+    "confidence": null,
+    "readiness": null,
+    "technicalSecurityScore": 96.4,
+    "coinsultScore": 100,
+    "criticalIssues": 0,
+    "highIssues": 0,
+    "auditors": [
+      "Coinsult",
+      "SolidityScan"
+    ],
+    "coinsultUrl": "https://app.coinsult.net/bsc/0x0a5bDC25afFB394F63ED8eB488E79a9129D10927",
+    "explorerUrl": "https://bscscan.com/address/0x0a5bDC25afFB394F63ED8eB488E79a9129D10927",
+    "contractVerified": true,
+    "affiliatedProject": true,
+    "scope": "External smart contract audits. Cryptoroule ecosystem project."
+  }
+]
