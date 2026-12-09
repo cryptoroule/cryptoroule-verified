@@ -50,10 +50,13 @@
       "report": null
     },
 
-    "verification": {
-      "badge": null,
-      "issuedAt": null,
-      "expiresAt": null
-    }
+   
+"verification": {
+  "badge": "https://github.com/cryptoroule/cryptoroule-verified/blob/main/badges/roule-verified.png?raw=true",
+  "approved": false,
+  "criticalIssues": null,
+  "issuedAt": null,
+  "expiresAt": null
+}
   }
 ]
