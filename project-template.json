@@ -1,0 +1,46 @@
+
+{
+  "id": "",
+  "name": "",
+  "symbol": "",
+  "category": "",
+  "chain": "",
+  "contract": null,
+  "stage": "Presale",
+  "status": "Listed",
+  "featured": false,
+  "affiliatedProject": null,
+
+  "description": {
+    "en": "",
+    "fr": ""
+  },
+
+  "links": {
+    "logo": null,
+    "website": null,
+    "whitepaper": null,
+    "presale": null,
+    "explorer": null,
+    "bubblemaps": null,
+    "x": null,
+    "telegram": null
+  },
+
+  "externalAudits": [],
+
+  "locks": [],
+
+  "iceberg": {
+    "audit": null,
+    "confidence": null,
+    "readiness": null,
+    "report": null
+  },
+
+  "verification": {
+    "badge": null,
+    "issuedAt": null,
+    "expiresAt": null
+  }
+}
