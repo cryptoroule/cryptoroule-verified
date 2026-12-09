@@ -1,1 +1,59 @@
 
+[
+  {
+    "id": "CR-2026-0001",
+    "name": "ROULE Token",
+    "symbol": "ROUL",
+    "category": "Utility Token",
+    "chain": "BNB Chain",
+    "contract": "0x0a5bDC25afFB394F63ED8eB488E79a9129D10927",
+    "stage": "Launched",
+    "status": "Listed",
+    "featured": false,
+    "affiliatedProject": true,
+
+    "description": {
+      "en": "Utility token for crypto education and community rewards.",
+      "fr": "Token utilitaire pour l'éducation crypto et les récompenses communautaires."
+    },
+
+    "links": {
+      "logo": "https://github.com/cryptoroule/cryptoroule-verified/blob/main/logos/roule.png?raw=true",
+      "website": "https://www.cryptoroule.com/",
+      "whitepaper": null,
+      "presale": null,
+      "explorer": "https://bscscan.com/address/0x0a5bDC25afFB394F63ED8eB488E79a9129D10927",
+      "bubblemaps": null,
+      "x": "https://x.com/cryptoroule",
+      "telegram": null
+    },
+
+    "externalAudits": [
+      {
+        "provider": "Coinsult",
+        "score": 100,
+        "url": "https://app.coinsult.net/bsc/0x0a5bDC25afFB394F63ED8eB488E79a9129D10927"
+      },
+      {
+        "provider": "SolidityScan",
+        "score": 96.4,
+        "url": null
+      }
+    ],
+
+    "locks": [],
+
+    "iceberg": {
+      "audit": null,
+      "confidence": null,
+      "readiness": null,
+      "report": null
+    },
+
+    "verification": {
+      "badge": null,
+      "issuedAt": null,
+      "expiresAt": null
+    }
+  }
+]
